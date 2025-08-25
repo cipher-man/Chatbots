@@ -1,0 +1,5 @@
+2025-08-19 11:09:06,638 - __main__ - INFO - LLM caching enabled
+2025-08-19 11:09:06,638 - __main__ - INFO - Loaded 5 document chunks
+2025-08-19 11:09:08,053 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:09:25,781 - __main__ - INFO - Vector store initialized and persisted
+2025-08-19 11:09:34,535 - __main__ - ERROR - Main loop error: This event loop is already running
